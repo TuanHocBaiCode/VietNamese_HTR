@@ -4,6 +4,7 @@ __pycache__/
 .github/modernize/
 demo.jpg
 TONG_HOP_DU_AN_CHO_CHATBOT_VIET_KHOA_LUAN.md
+output/
 data/raw/*
 !data/raw/.gitkeep
 data/processed/*

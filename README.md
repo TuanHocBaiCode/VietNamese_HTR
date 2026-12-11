@@ -113,7 +113,6 @@ VietNamese_HRT/
 ├── tests/                           # Unit tests cho các thành phần cốt lõi
 ├── notebooks/                       # 8 notebook mốc chính (06, 25, 44, 54, 55, 59, 60, 61)
 ├── reports/                         # 8 báo cáo kiểm toán/kết quả cốt lõi và 5 sơ đồ, biểu đồ (figures/)
-├── output/                          # Bản khóa luận (.docx), slide thuyết trình (.pptx) và lời thoại
 ├── source_split_lists/              # Danh sách phân chia tập train/validation/test gốc
 └── runs/
     └── visual_decoder_adaptation_ab_20261122/A/epoch_04.pt   # Checkpoint chốt A55 (Git LFS)
