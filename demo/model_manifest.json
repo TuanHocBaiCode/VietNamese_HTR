@@ -1,0 +1,85 @@
+{
+  "schema": "FrozenDemo61-v1",
+  "selected_on": "2026-11-24",
+  "policy": "G1",
+  "checkpoint": "runs/visual_decoder_adaptation_ab_20261122/A/epoch_04.pt",
+  "vocab": "demo/assets/vocab.json",
+  "lexicon": "demo/assets/train_lexicon.json",
+  "lm": "demo/assets/text_lm.json",
+  "parameters": {
+    "CTC_weight": 0.5,
+    "length_alpha": 0.8,
+    "LM_weight": 0.5,
+    "first_budget": 24,
+    "second_budget": 12,
+    "second_seeds": 1,
+    "max_changed_units": 2
+  },
+  "validation_metrics": {
+    "samples": 1229,
+    "S": 4313,
+    "D": 1468,
+    "I": 733,
+    "char_errors": 6514,
+    "word_errors": 4051,
+    "ref_chars": 83806,
+    "ref_words": 19318,
+    "exact": 200,
+    "CER_pct": 7.7727131708946855,
+    "WER_pct": 20.97007971839735,
+    "mean_pred_length": 67.59235150528885,
+    "digit_edits": 196
+  },
+  "historical_validation": true,
+  "examples": [
+    {
+      "path": "demo/assets/example_1.png",
+      "label": "Ảnh mẫu 1",
+      "origin": "VNOnDB / train",
+      "train_index": 0
+    },
+    {
+      "path": "demo/assets/example_2.png",
+      "label": "Ảnh mẫu 2",
+      "origin": "VNOnDB / train",
+      "train_index": 1
+    },
+    {
+      "path": "demo/assets/example_3.png",
+      "label": "Ảnh mẫu 3",
+      "origin": "VNOnDB / train",
+      "train_index": 12
+    }
+  ],
+  "recipe_sha256": "7b990c9ab19ae497b1f4fee0f96e5a48cdf1fcd080289f5363f83b77302c9c80",
+  "files": {
+    "demo/assets/example_1.png": "d12052b872999d1c5cd4f302704538a82d7fa44f00a99f49db96916a21d450e5",
+    "demo/assets/example_2.png": "80329091e5a84e0288c08a2a0d7a8d6d996b4b629b8824bbd11b17602dd9c42a",
+    "demo/assets/example_3.png": "403b3d303adabbfe51a4eb44e2c0c4be617a893ca8fd194401daaa21d758520f",
+    "demo/assets/text_lm.json": "419f014273c55e85b37e5bdbf8a305c5f5cd908af8aab6e843bacd40559e8d59",
+    "demo/assets/train_lexicon.json": "73a79ab97ce885109b3ac2b9ce8b0a6c836e7f4fc608ffa232addef9167bdee0",
+    "demo/assets/vocab.json": "6d41aacc5b0694a9dffdbbe3e23ba4aaaa5c8d4390b075894d871434d521d035",
+    "demo/image_input.py": "f41e93411c9de97f35205f0aa1d175816a936dee386e07319e69a2c3792afd20",
+    "demo/inference.py": "0215b73ed6269ef5fccc494d3db8352aae8694037dbfe2926f7960f57930423a",
+    "models/__init__.py": "8854bf09c7735cd560e82ddb6c62aa9b7337894d4820280a17d595045bb3ad55",
+    "models/ctc_attention_beam_v2.py": "6dd62083c4f715ca9d24b05b8c1b45b3a09920d364e533c25fdc77655b904e13",
+    "models/densenet_backbone.py": "084eb4cd143c00c6bc71b0010b6a2dc6dc0d15b8142c45075ae7a533122d3f37",
+    "models/densenet_backbone_v2.py": "15062750e5fd33040c37ea198b0db2079852681a94444a8b12a7c360748a7262",
+    "models/hybrid_model_v2.py": "ff32e28cc3bbb867f7c8c96a77adef58755350e7201cf0255eb31f4e3770cb51",
+    "models/hybrid_model_v2_visual_refinement.py": "68a7cbc611fd15b22528656eac34d23044e4455153e0441dc07ded46f104ccd8",
+    "models/positional_encoding.py": "45deb4b195d7cbd75df0b5db5b866554094362f8c93c491f04f91137f283c073",
+    "models/transformer_decoder.py": "e9668f8d217d2d7a4f7d5b9c1e5cd9b9f8267655a43d1507b9dbe31debe3f680",
+    "runs/visual_decoder_adaptation_ab_20261122/A/epoch_04.pt": "f805deb6917c18c5813059f82af5f106cf47e2834c9d7e1eb981bd120c0eb732",
+    "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/candidate_pool_inference.py": "3aada1271c3453c2a2d7cd45f59f4243a54df8d28e6f98337f24c0413392a23f",
+    "scripts/contextual_ctc_adapter.py": "78f675f6ea1acb759a6d469a925b67bf03ce96b5a4dd28f64475ba85343269dd",
+    "scripts/contextual_memory_bridge.py": "7f02e11e7b2e2906f3e4fd4d17595117dccb8b80e945b87ed55c7fbbaef58cfa",
+    "scripts/controlled_contextual_ctc.py": "fbe49bfdcceb9975674e1a2e4432d9741a456d9876f2d6bd0ac7f87a25562304",
+    "scripts/ctc_candidate_union.py": "d082df246bd62fca38d90070557a51813dcfc937e7ccd02f85e78d29dd4ad241",
+    "scripts/iterative_lexicon_inference.py": "9038015bcefd4c0a60c3173a73497ae178cb1c1ae392723bf60969b7371ff171",
+    "scripts/iterative_lexicon_search.py": "7db94f82194c8a3b3557a598f5ebc4fb35fac620a667f2fd97f0eb6dc2e2aed0",
+    "scripts/lexicon_candidate_expansion.py": "a555870de3bda9664f288c30d1f2b5cc0abb6a4b0d262fb387cd72060a84c324",
+    "scripts/locked_train_lm_inference.py": "cb0f43cfbb29c67f0168383a1d9c1ce0d9ec3e9118b5f47a9f74426530b6dc48",
+    "scripts/train_text_lexicon.py": "1da337cb5fd03b58f46544b025a0386dd4c1c91b47000f0dd963b0509ff6aa7f"
+  }
+}

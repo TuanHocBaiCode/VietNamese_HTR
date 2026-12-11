@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.github/modernize/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+runs/*
+!runs/.gitkeep
+!runs/visual_decoder_adaptation_ab_20261122/
+runs/visual_decoder_adaptation_ab_20261122/*
+!runs/visual_decoder_adaptation_ab_20261122/A/
+runs/visual_decoder_adaptation_ab_20261122/A/*
+!runs/visual_decoder_adaptation_ab_20261122/A/epoch_04.pt

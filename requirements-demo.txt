@@ -1,0 +1,7 @@
+# Reuse the project's existing CUDA torch installation. Do not reinstall torch here.
+streamlit>=1.50,<2
+numpy>=1.24
+Pillow>=10.0
+pandas>=2.0
+tqdm>=4.66
+matplotlib>=3.7
